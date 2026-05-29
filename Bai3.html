@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <script>
+        function giaiThua (number) 
+        {
+            let result = 1;
+            for (let i=1; i<=number; i++) {
+                result *= i;
+            }
+            return result;
+        }
+        let n = Number(prompt("Nhập số muốn tính: "))
+        if (!Number.isFinite(n) || n < 0) {
+            console.log("Dữ liệu không hợp lệ");
+        } else {
+            console.log("Giai thừa của số " + n + " là " + giaiThua(n));
+        }
+    </script>
+</body>
+</html>

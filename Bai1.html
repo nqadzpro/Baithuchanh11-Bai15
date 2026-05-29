@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <script>
+        function binhPhuong (number) {
+            bP = number * number;
+            return bP;
+        }
+        let n = Number(prompt("Nhập vào số cần tính bình phương"));
+        if (!Number.isFinite(n))
+           console.log("Dữ liệu không hợp lệ");
+        else {
+            console.log("Bình phương của "+ n + " là: " + binhPhuong(n));
+        }
+    </script>
+</body>
+</html>
